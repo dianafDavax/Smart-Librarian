@@ -1,0 +1,34 @@
+[
+  {
+    "title": "The song of Achilles",
+    "author": "Madeline Miller",
+    "rating": 4,
+    "genres": [
+      "Romance",
+      "Fantasy"
+    ],
+    "themes": [
+      "love",
+      "fate",
+      "war"
+    ],
+    "liked": true,
+    "notes": "i give this book 4 stars"
+  },
+  {
+    "title": "Fourth Wing",
+    "author": "Rebecca Yarros",
+    "rating": 5,
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "themes": [
+      "war",
+      "dragons",
+      "survival"
+    ],
+    "liked": true,
+    "notes": "ten out of ten"
+  }
+]
